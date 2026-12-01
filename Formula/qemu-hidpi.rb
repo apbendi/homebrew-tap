@@ -4,8 +4,8 @@
 class QemuHidpi < Formula
   desc "Generic machine emulator with HiDPI fixes for the Cocoa display"
   homepage "https://github.com/apbendi/homebrew-tap"
-  url "https://download.qemu.org/qemu-11.1.2.tar.xz"
-  sha256 "731b5681e4bb18be313231579b8efd0296c5b015fa36dc533874b639ba838016"
+  url "https://download.qemu.org/qemu-11.1.4.tar.xz"
+  sha256 "2ec793f6eb71425797906837e05f7539df2ba580810d5bcfcbb06f2dc9b07458"
   license "GPL-2.0-only"
 
   livecheck do
